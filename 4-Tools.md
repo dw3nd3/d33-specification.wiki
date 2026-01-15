@@ -2,4 +2,8 @@
 
 ## Browsers
 
-- [tr4sg0](#). Made with python and pygame, extensible with plugins.
+A full implementation is work in progress.
+
+## Other
+
+Empty for now.

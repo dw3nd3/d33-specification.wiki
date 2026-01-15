@@ -4,7 +4,7 @@
 
 **Contents of this wiki:**
 
-- For a quick, practical introduction, visit the [tutorial](1-Tutorial.md).
-- If you want a complete, formal understanding, visit the [specification](2-Specification.md) page.
-- If you want to learn about the ideas and process behind dw3nd3's design, visit the [history and philosophy](3-History-and-philosophy.md) page.
-- In the [tools](4-Tools.md) page, you'll find useful software from the d33 ecosystem.
+- For a quick, practical introduction, visit the [tutorial](1-Tutorial).
+- If you want a complete, formal understanding, visit the [specification](2-Specification) page.
+- If you want to learn about the ideas and process behind dw3nd3's design, visit the [history and philosophy](3-History-and-philosophy) page.
+- In the [tools](4-Tools) page, you'll find useful software from the d33 ecosystem.
