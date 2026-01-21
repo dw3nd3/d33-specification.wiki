@@ -7,4 +7,4 @@ Instead of hypertext, the dw3nd3 web is made of interconnected rooms defined by 
 - For a quick, practical introduction, visit the [tutorial](1-Tutorial).
 - If you want a complete, formal understanding, visit the [specification](2-Specification) page.
 - In the [tools and projects](3-Tools-and-projects) page, you'll find useful software from the d33 ecosystem.
-- If you want to learn about the ideas and process behind dw3nd3's design, read the [this blog post](#).
+- If you want to learn about the ideas and process behind dw3nd3's design, read the [this blog post](https://miguelmj.dev/blog/what-if-the-web-was-not-hypertext).
