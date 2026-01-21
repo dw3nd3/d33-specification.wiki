@@ -9,7 +9,7 @@ Use it to hint the presence of a [D33](0-Home) Room in a webpage.
 ```
 
 <!--
-D33-ROOM LAY[123.1@1T123.]
+D33-ROOM LAY[123.1@8.1T123.]
 RUL sign _:say[You really are one smart duende ;)]
 MAP T rule[sign]
 D33-END

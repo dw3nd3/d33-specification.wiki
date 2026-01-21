@@ -49,12 +49,12 @@ Note that IDs can't use uppercase characters.
 
 A room is defined by a set of directives. These are the standard directives:
 
-- **`PAL`**. Defines the room's palette.
+- **`PAL`**. Defines the room's palette. The four colors are identified in order by the letters `a`, `b`, `c` and `d`.
 - **`SPR`**. Defines a sprite with an ID. It can be used in two ways.
-  - With a sequence of 64 characters with possible values: `a`, `b`, `c` or `d` corresponding to a colors 1, 2, 3 and 4 in the palette.
+  - With a sequence of 64 characters with possible values: `a`, `b`, `c` or `d` corresponding to a colors in the palette.
   - With a string, containing a RLE (Running Length Encoding) compressed version of the sprite.
 - **`LAY`**. Defines the layout of the room. It can also be used in two ways.
-  - With a sequence of 256 characters, with any possible ASCII value except angular or square brackets (`<>[]`). Each char corresponds with a **kind of tile**, defined with the `MAP` directive.
+  - With a sequence of 256 characters, with any possible ASCII value except angular brackets (`<>`). Each char corresponds with a **kind of tile**, defined with the `MAP` directive.
 
   - With a string, containing the RLE compressed version of the layout.    
 - **`MAP`**. Used to assign properties to tile dictionaries. There are two ways to identify the target tiles:
@@ -99,8 +99,8 @@ Any d33 browser must:
 - Use the `sprite` key of the tile dictionary to choose the sprite to render on a tile.
 - Use the `wall` key of the tile dictionary to tell if a tile is solid.
 - Use the `rule` key of the tile dictionary to choose the rule set to apply on user interaction.
-- Provide three fallback sprites for IDs `tile`, `sign`, `door`, `chest` and `wall`.
-- Provide three default tile kinds for characters dot `.`, `T`, `E`, `O` and `#` with the following dictionaries:
+- Provide fallback sprites for IDs `tile`, `sign`, `door`, `chest` and `wall`.
+- Provide default tile kinds for characters dot `.`, `T`, `E`, `O` and `#` with the following dictionaries:
     - `.`:
       - `sprite`: `tile`
     - `T`:

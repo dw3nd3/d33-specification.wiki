@@ -1,10 +1,10 @@
 # dw3nd3
 
-*dw3nd3* is leetspeak for the spanish word "duende" mixed with the word "web". It can be referred to as d33 for short. It is an experimental creative approach to the conventional idea of web.
+*dw3nd3*, or d33 for short, is an experimental, creative approach to the conventional idea of web.
 
-**Contents of this wiki:**
+Instead of hypertext, the dw3nd3 web is made of interconnected rooms defined by 16x16 grids. It reimagines the web experience as videogame-like exploration.
 
 - For a quick, practical introduction, visit the [tutorial](1-Tutorial).
 - If you want a complete, formal understanding, visit the [specification](2-Specification) page.
-- If you want to learn about the ideas and process behind dw3nd3's design, visit the [history and philosophy](3-History-and-philosophy) page.
-- In the [tools](4-Tools) page, you'll find useful software from the d33 ecosystem.
+- In the [tools and projects](3-Tools-and-projects) page, you'll find useful software from the d33 ecosystem.
+- If you want to learn about the ideas and process behind dw3nd3's design, read the [this blog post](#).
