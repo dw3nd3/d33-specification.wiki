@@ -2,7 +2,7 @@
 
 ## Getting started
 
-The first thing you need is a [d33 browser](4-Tools). For this tutorial we will assume you are using **tr4sg0**, a d33 browser made in python.
+The first thing you need is a [d33 browser](3-Tools-and-projects). For this tutorial we will assume you are using [tr4sg0]([dw3nd3/d33-pyclient](https://github.com/dw3nd3/tr4sg0)), a d33 browser made in python.
 
 The first step is to open a URL where you know there will be a d33 room. For example, this very page:
 
