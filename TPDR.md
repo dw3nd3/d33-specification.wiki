@@ -2,7 +2,7 @@
 
 TPDR means _"This Page has a Dw3nd3 Room"_.
 
-Use it to hint the presence of a [D33](0-Home) Room in a webpage.
+Use it to hint the presence of a [D33](Home) Room in a webpage.
 
 ```html
 <a href="https://github.com/dw3nd3/d33-specification/wiki/TPDR" title="This Page has a Dw3nd3 Room">TPDR</a>
