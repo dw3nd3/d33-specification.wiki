@@ -2,12 +2,12 @@
 
 ## Getting started
 
-The first thing you need is a [d33 browser](3-Tools-and-projects). For this tutorial we will assume you are using [tr4sg0]([dw3nd3/d33-pyclient](https://github.com/dw3nd3/tr4sg0)), a d33 browser made in python.
+The first thing you need is a [d33 browser](3-Tools-and-projects). For this tutorial we will assume you are using [tr4sg0](https://github.com/dw3nd3/tr4sg0), a d33 browser made in python.
 
 The first step is to open a URL where you know there will be a d33 room. For example, this very page:
 
 ```sh
-python t40.py "https://github.com/dw3nd3/d33-specification/wiki/1-Tutorial"
+python t40 "https://github.com/dw3nd3/d33-specification/wiki/1-Tutorial"
 ```
 
 The browser will download the HTML and will find the following text:
@@ -242,7 +242,12 @@ SPR [9a6b2a1b4c1b2a1b4c1b2a1b4c1b2a1b4d1b2a6b9a]
 MAP A sprite[my_sprite]
 LAY [21.5A6.1@223.]
 ```
-However, this is better done programatically than by hand. Whenever a good minifier is implemented, it will be linked here for reference.
+However, this is better done programatically than by hand. As well as being a browser, [tr4sg0](https://github.com/dw3nd3/tr4sg0) can also be used to minify a room:
+
+```
+t40 --minify route/to/room > minified_room
+# Note that it outputs the room definition alone!
+```
 
 ## Final considerations
 
