@@ -7,7 +7,7 @@ The first thing you need is a [d33 browser](3-Tools-and-projects). For this tuto
 The first step is to open a URL where you know there will be a d33 room. For example, this very page:
 
 ```sh
-python t40 "https://github.com/dw3nd3/d33-specification/wiki/1-Tutorial"
+t40 "https://github.com/dw3nd3/d33-specification/wiki/1-Tutorial"
 ```
 
 The browser will download the HTML and will find the following text:
